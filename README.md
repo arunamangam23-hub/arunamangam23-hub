@@ -126,15 +126,6 @@ A web-based Learning Management System designed around student registration, stu
 
 **Technologies:** HTML · CSS · JavaScript
 
-### 🚀 More Projects
-
-Explore my repositories to discover more of my development work.
-
-<div align="center">
-
-<a href="https://github.com/arunamangam23-hub?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-GitHub-9B456C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 
 </div>
 
