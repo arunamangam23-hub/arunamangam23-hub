@@ -1,159 +1,155 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&text=ARUNA%20MANGAM&fontSize=65&color=0:020617,50:0F172A,100:164E63&stroke=38BDF8&strokeWidth=2&fontColor=FFFFFF&animation=fadeIn&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20MCA%20STUDENT&descSize=17&descAlignY=70"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09000D,40:3D102D,100:9D174D&height=240&section=header&text=ARUNA%20MANGAM&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=JAVA%20FULL%20STACK%20DEVELOPER&descSize=19&descAlignY=58"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=23&duration=2500&pause=800&color=F472B6&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Aruna+Mangam+%E2%9C%A8;Java+Full+Stack+Developer;MCA+Student+%7C+Tech+Enthusiast;Building+Ideas+Into+Applications;Code.+Create.+Innovate." />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Solutions+Through+Code;Java+%7C+JDBC+%7C+MySQL+%7C+Web+Development;Turning+Ideas+Into+Working+Applications;Always+Learning.+Always+Building." />
-
-<br/><br/>
-
-<a href="https://github.com/arunamangam23-hub">
-<img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 <a href="https://arunamangam23.github.io/Aruna-Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-9D174D?style=for-the-badge"/>
 </a>
 
-<a href="mailto:arunamangam23@gmail.com">
-<img src="https://img.shields.io/badge/Contact%20Me-Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://www.linkedin.com/in/arunamangam/">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-181018?style=for-the-badge&logo=linkedin&logoColor=F472B6"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=arunamangam23-hub&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=arunamangam23-hub&style=for-the-badge&color=9D174D&label=PROFILE+VISITORS"/>
 
 </div>
 
----
+<br/>
 
-<h2 align="center">01 / DEVELOPER PROFILE</h2>
+<div align="center">
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td align="center" width="35%">
 
-### Hi, I'm Aruna Mangam 👋
+<img src="https://github.com/arunamangam23-hub.png" width="180" style="border-radius:50%"/>
 
-I'm a Java Full Stack Developer and MCA student passionate about developing practical software applications and solving real-world problems through technology.
+<br/><br/>
 
-My development journey focuses on Java programming, database connectivity, web development and building applications with clean, structured code.
+**ARUNA MANGAM**
 
-I enjoy transforming concepts into functional applications while continuously improving my technical and problem-solving abilities.
+`JAVA DEVELOPER`
 
-**Currently focused on:**
-- Java & Object-Oriented Programming
-- JDBC and MySQL Database Development
-- Frontend Development
-- Full Stack Application Development
-- Data Structures & Problem Solving
+📍 Kakinada, India
 
 </td>
 
-<td width="40%" align="center" valign="middle">
+<td width="65%">
 
-<img src="https://github-readme-stats.vercel.app/api?username=arunamangam23-hub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" width="100%"/>
+## 01. Hello, I'm Aruna.
+
+A passionate Java Full Stack Developer and MCA student who enjoys transforming ideas into functional applications.
+
+I believe in continuous learning, practical development and building technology that solves real-world problems.
+
+✦ Java Development  
+✦ Web Technologies  
+✦ Database Management  
+✦ Full Stack Application Development  
 
 </td>
 </tr>
 </table>
 
----
+</div>
 
-<h2 align="center">02 / TECHNICAL EXPERTISE</h2>
+---
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+# 02. TECHNICAL EXPERTISE
+
+`MY DEVELOPMENT TOOLKIT`
+
+<br/>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### PROGRAMMING
 
 <img src="https://skillicons.dev/icons?i=java,js&theme=dark"/>
 
-### FRONTEND DEVELOPMENT
+</td>
+
+<td width="50%" align="center">
+
+### FRONTEND
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark"/>
 
-### BACKEND & DATABASE
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### DATABASE & BACKEND
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+
+<br/>
+
+`JDBC` `SQL` `CRUD` `OOP`
+
+</td>
+
+<td width="50%" align="center">
 
 ### DEVELOPMENT TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse&theme=dark"/>
 
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Programming & Java
-
-- Core Java
-- Object-Oriented Programming
-- Classes and Objects
-- Constructors
-- Arrays and Strings
-- Exception Handling
-- Interfaces
-- Lambda Expressions
-- J2EE Fundamentals
-
-</td>
-<td width="50%" valign="top">
-
-### Database & Web
-
-- MySQL
-- SQL Queries
-- JDBC
-- CRUD Operations
-- Database Connectivity
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-
 </td>
 </tr>
 </table>
 
 ---
 
-<h2 align="center">03 / PROFESSIONAL EXPERIENCE</h2>
+<div align="center">
+
+# 03. PROFESSIONAL EXPERIENCE
+
+`WHERE I TURN KNOWLEDGE INTO EXPERIENCE`
+
+</div>
 
 <table>
 <tr>
 <td>
 
-### 💼 Java Full Stack Developer Intern
+### ✦ JAVA FULL STACK DEVELOPER INTERN
 
 **VCUBE Software Solutions Pvt. Ltd.**
 
-`APRIL 2026 — OCTOBER 2026` &nbsp; | &nbsp; `6 MONTHS`
+`APRIL 2026 — OCTOBER 2026`
 
----
+**PROJECT:** Student Management Portal
 
-**PROJECT ASSIGNMENT**
+Developed a student management application with features for organizing student information and academic records.
 
-Student Management Portal
+**Responsibilities**
 
-**KEY CONTRIBUTIONS**
+- Developed student registration and profile management.
+- Implemented attendance and academic record management.
+- Connected Java applications with MySQL using JDBC.
+- Performed database CRUD operations using SQL.
+- Applied input validation and exception handling.
+- Tested application functionality and debugged errors.
+- Used Git and GitHub for version control.
 
-- Developed a Student Management Portal to organize student information.
-- Implemented student registration and profile management.
-- Created attendance and academic record management features.
-- Integrated Java applications with MySQL using JDBC.
-- Executed database operations using SQL queries.
-- Implemented input validation and exception handling.
-- Tested application functionality and resolved bugs through debugging.
-- Managed project files and code changes using Git and GitHub.
+**TECHNOLOGIES**
 
-**TECHNOLOGY STACK**
-
-`JAVA` `OOP` `JDBC` `MYSQL` `SQL` `HTML5` `CSS3` `BOOTSTRAP` `GIT`
+`JAVA` `OOP` `JDBC` `MYSQL` `SQL` `HTML` `CSS` `BOOTSTRAP` `GIT`
 
 </td>
 </tr>
@@ -161,51 +157,51 @@ Student Management Portal
 
 ---
 
-<h2 align="center">04 / FEATURED PROJECTS</h2>
-
 <div align="center">
+
+# 04. SELECTED PROJECTS
+
+`SOME THINGS I'VE BUILT`
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>01. Student Management Portal</h3>
+### ✦ 01. Student Management Portal
 
-<img src="https://img.shields.io/badge/JAVA-Backend-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/MySQL-Database-blue?style=flat-square"/>
+A system designed to organize and manage student information.
 
-A student management application designed to organize and maintain student information.
+**Features**
 
-**Core Features**
 - Student Registration
 - Profile Management
 - Attendance Tracking
 - Academic Records
 - Database Operations
 
-**Stack:** Java, JDBC, MySQL, HTML, CSS, Bootstrap.
+`JAVA` `JDBC` `MYSQL`
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3>02. Personal Portfolio</h3>
+### ✦ 02. Personal Portfolio
 
-<img src="https://img.shields.io/badge/HTML5-Frontend-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/JavaScript-Interactive-yellow?style=flat-square"/>
+My personal digital space showcasing my developer identity, skills and achievements.
 
-A responsive personal portfolio website showcasing professional identity, skills and projects.
+**Features**
 
-**Core Features**
+- Responsive Interface
 - Professional Introduction
-- Technical Skills
 - Project Showcase
-- Education & Achievements
-- Responsive Design
+- Skills & Education
+- Interactive Elements
 
-**Stack:** HTML5, CSS3, JavaScript, Bootstrap.
+`HTML` `CSS` `JAVASCRIPT` `BOOTSTRAP`
 
-<a href="https://arunamangam23.github.io/Aruna-Portfolio/">VIEW LIVE PROJECT ↗</a>
+<a href="https://arunamangam23.github.io/Aruna-Portfolio/">✦ VIEW LIVE WEBSITE</a>
 
 </td>
 </tr>
@@ -213,181 +209,150 @@ A responsive personal portfolio website showcasing professional identity, skills
 <tr>
 <td width="50%" valign="top">
 
-<h3>03. Library Inventory Tracker</h3>
+### ✦ 03. Library Inventory Tracker
 
-<img src="https://img.shields.io/badge/Java-Core-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/OOP-Concepts-blue?style=flat-square"/>
+A Java application for maintaining library book records.
 
-A Java application designed to manage basic library book records.
+**Features**
 
-**Core Features**
 - Add Books
-- View Book Details
-- Update Records
-- Remove Books
-- ArrayList-Based Storage
+- View Records
+- Update Information
+- Delete Records
+- ArrayList Storage
 
-**Stack:** Core Java, OOP, Collections Framework.
+`JAVA` `OOP` `COLLECTIONS`
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3>04. Naruto Wallpaper Gallery</h3>
+### ✦ 04. Naruto Wallpaper Gallery
 
-<img src="https://img.shields.io/badge/HTML5-Structure-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/CSS3-Styling-blue?style=flat-square"/>
+A responsive anime wallpaper gallery.
 
-A responsive anime wallpaper gallery designed to display Naruto wallpapers.
+**Features**
 
-**Core Features**
 - Image Gallery
 - Responsive Layout
-- Organized Image Display
+- Organized Display
 - Bootstrap Components
 
-**Stack:** HTML5, CSS3, Bootstrap.
+`HTML` `CSS` `BOOTSTRAP`
 
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
-
-<h2 align="center">05 / EDUCATION</h2>
 
 <div align="center">
 
-<table width="100%">
+# 05. EDUCATION
+
+`MY ACADEMIC JOURNEY`
+
+</div>
+
+<table>
 <tr>
-<td align="center" width="15%">
-
-🎓
-
-</td>
-<td width="85%">
+<td width="12%" align="center">🎓</td>
+<td>
 
 ### MASTER OF COMPUTER APPLICATIONS
 
 **Kakinada Institute of Engineering and Technology**
 
-2025 – 2027 &nbsp; | &nbsp; Currently Pursuing
-
-`POSTGRADUATE`
+2025 – 2027 | Currently Pursuing
 
 </td>
 </tr>
 
 <tr>
-<td align="center">
-
-💻
-
-</td>
+<td align="center">💻</td>
 <td>
 
 ### BACHELOR OF SCIENCE — COMPUTER SCIENCE
 
 **Aditya Degree College**
 
-2021 – 2024 &nbsp; | &nbsp; CGPA: 8.3/10
-
-`UNDERGRADUATE`
+2021 – 2024 | CGPA: 8.3/10
 
 </td>
 </tr>
 
 <tr>
-<td align="center">
-
-📚
-
-</td>
+<td align="center">📚</td>
 <td>
 
 ### INTERMEDIATE — MPC
 
 **Gamyam Junior College**
 
-2019 – 2021 &nbsp; | &nbsp; 869/1000
+2019 – 2021 | 869/1000
 
 </td>
 </tr>
 
 <tr>
-<td align="center">
-
-🏫
-
-</td>
+<td align="center">🏫</td>
 <td>
 
-### SECONDARY SCHOOL CERTIFICATE
+### SECONDARY SCHOOL
 
 **Z.P.P. High School**
 
-2018 – 2019 &nbsp; | &nbsp; CGPA: 9.8/10
+2018 – 2019 | CGPA: 9.8/10
 
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
 
-<h2 align="center">06 / ACHIEVEMENTS & LEADERSHIP</h2>
+<div align="center">
+
+# 06. ACHIEVEMENTS & LEADERSHIP
+
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
 ### 🏆 GeeksforGeeks
 
 **Campus Ambassador**
 
-- Achieved Top 500 India ranking during first tenure at KIET.
-- Participated in campus engagement activities.
-- Shared learning opportunities with students.
+Top 500 India ranking during first tenure at KIET.
 
 </td>
 
-<td width="50%" valign="top">
+<td width="50%">
 
-### 🌟 Unstop
+### ✦ Unstop
 
 **Campus Ambassador**
 
-- Promoted student opportunities.
-- Shared learning programs.
-- Encouraged participation in competitions.
+Promoting student opportunities and learning programs.
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td>
 
-### 🤖 Robo Race — 2024
+### 🤖 Robo Race 2024
 
-**Competitor & Volunteer**
-
-- Participated in a technical event.
-- Supported event activities and coordination.
+Competitor and Volunteer.
 
 </td>
 
-<td width="50%" valign="top">
+<td>
 
 ### 👩‍💼 MCA Class Representative
 
-**Student Leadership**
-
-- Coordinating communication between students and faculty.
-- Sharing academic announcements.
-- Communicating student concerns.
+Student communication and leadership.
 
 </td>
 </tr>
@@ -395,78 +360,78 @@ A responsive anime wallpaper gallery designed to display Naruto wallpapers.
 
 ---
 
-<h2 align="center">07 / GITHUB ANALYTICS</h2>
+<div align="center">
+
+# 07. GITHUB ANALYTICS
+
+</div>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arunamangam23-hub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=arunamangam23-hub&show_icons=true&theme=radical&bg_color=130810&title_color=F472B6&icon_color=EC4899&text_color=FFFFFF&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunamangam23-hub&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunamangam23-hub&layout=compact&theme=radical&bg_color=130810&title_color=F472B6&text_color=FFFFFF&hide_border=true"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=arunamangam23-hub&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=arunamangam23-hub&theme=radical&background=130810&ring=F472B6&fire=EC4899&currStreakLabel=F472B6&hide_border=true"/>
 
 </div>
 
 ---
 
-<h2 align="center">08 / BEYOND DEVELOPMENT</h2>
-
 <div align="center">
 
-| INTEREST | DESCRIPTION |
-|:---:|:---|
-| 📱 Content Creation | Sharing knowledge and engaging with developer communities |
-| 💃 Dancing | Creativity, energy and expression |
-| 🎧 Music | Inspiration and relaxation |
-| 📸 Photography | Capturing meaningful moments |
-| 🌱 Learning | Exploring new technologies and opportunities |
+# 08. BEYOND THE CODE
 
-</div>
+`A LITTLE MORE ABOUT ME`
+
+💃 Dancing &nbsp; • &nbsp; 🎧 Music
+
+📸 Photography &nbsp; • &nbsp; 📱 Content Creation
+
+🌱 Learning &nbsp; • &nbsp; 🤝 Community Engagement
 
 ---
 
-<h2 align="center">09 / CONNECT WITH ME</h2>
-
-<div align="center">
+# 09. LET'S CONNECT
 
 <a href="mailto:arunamangam23@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-9D174D?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/arunamangam/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-181018?style=for-the-badge&logo=linkedin&logoColor=F472B6"/>
 </a>
 
 <a href="https://github.com/arunamangam23-hub">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-181018?style=for-the-badge&logo=github&logoColor=F472B6"/>
 </a>
 
 <a href="https://www.geeksforgeeks.org/profile/arunamangam">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+<img src="https://img.shields.io/badge/GEEKSFORGEEKS-9D174D?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
 
 <a href="https://www.skills.google/public_profiles/53f3c521-d0ac-4c15-8728-f0d1ff4bd365">
-<img src="https://img.shields.io/badge/Google_Cloud-Learning-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE_CLOUD-181018?style=for-the-badge&logo=googlecloud&logoColor=F472B6"/>
 </a>
 
 <a href="https://www.salesforce.com/trailblazer/arunamangam">
-<img src="https://img.shields.io/badge/Salesforce-Profile-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+<img src="https://img.shields.io/badge/SALESFORCE-9D174D?style=for-the-badge&logo=salesforce&logoColor=white"/>
 </a>
 
 <a href="https://youtube.com/@arunaxnaidu">
-<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOUTUBE-181018?style=for-the-badge&logo=youtube&logoColor=F472B6"/>
 </a>
 
 <a href="https://www.instagram.com/aruna_mangam/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/INSTAGRAM-9D174D?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### Building Skills. Creating Solutions. Growing Every Day.
+### ✨ Creating • Learning • Innovating
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:164E63&height=120&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09000D,40:3D102D,100:9D174D&height=150&section=footer"/>
 
 </div>
