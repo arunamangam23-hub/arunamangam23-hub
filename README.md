@@ -4,7 +4,77 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080D1A,30:142B55,65:1D4ED8,100:06B6D4&text=ARUNA%20MANGAM&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20MCA%20STUDENT&descSize=18&descAlignY=60&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080D1A,30:142B55,65:1D4ED8,100:06B6D4&text=ARUNA%20MANGAM&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20MCA%20STUDENT&descSize=18&descAlignY=60&animation=fad<!-- EDUCATION & SKILLS -->
+<h2 align="center">🎓 Education & Technical Expertise</h2>
+<br>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🎓 EDUCATION</h3>
+<hr>
+
+<div align="center">
+
+### 🎓 Master of Computer Applications
+**MCA – Pursuing**
+
+Building expertise in software development, programming and computer applications.
+
+<br>
+
+### 🎓 Bachelor's Degree
+**B.Sc. – Artificial Intelligence & Robotics**
+
+Focus on programming, intelligent systems and emerging technologies.
+
+</div>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">💻 TECHNICAL SKILLS</h3>
+<hr>
+
+<div align="center">
+
+**Programming & Development**
+
+<img src="https://skillicons.dev/icons?i=java,html,css,js" />
+
+<br>
+
+**Database & Tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,eclipse" />
+
+<br>
+
+**Professional Skills**
+
+- UI Design
+- UX Design
+- Responsive Layouts
+- Design Systems
+- Interaction Design
+- Problem Solving
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="90%"/>
+
+</div>
+eIn"/>
 
 <br/>
 
