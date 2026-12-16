@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aruna Mangam</h1>
-<h3 align="center">🌐 Web Developer | MCA Student | From Kakinada</h3>
+<h3 align="center">🌐 JAva Full Stack Developer | MCA Student | From Kakinada</h3>
 
 <p align="center">
   <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="400"/>
