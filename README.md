@@ -4,7 +4,70 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080D1A,30:142B55,65:1D4ED8,100:06B6D4&text=ARUNA%20MANGAM&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20MCA%20STUDENT&descSize=18&descAlignY=60&animation=fad<!-- EDUCATION & SKILLS -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080D1A,30:142B55,65:1D4ED8,100:06B6D4&text=ARUNA%20MANGAM&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20MCA%20STUDENT&descSize=18&descAlignY=60&animat<!-- ================= EDUCATION ================= -->
+
+<h2 align="center">🎓 EDUCATION JOURNEY</h2>
+
+<br>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/MCA-Currently%20Pursuing-2563EB?style=for-the-badge&logo=academia&logoColor=white"/>
+
+### Master of Computer Applications
+**MCA | Postgraduate**
+
+Developing expertise in programming, software engineering and application development.
+
+<br>
+
+<img src="https://img.shields.io/badge/B.Sc-Artificial%20Intelligence%20%26%20Robotics-0891B2?style=for-the-badge&logo=robotframework&logoColor=white"/>
+
+### Bachelor of Science
+**Artificial Intelligence & Robotics**
+
+Explored programming, artificial intelligence and intelligent technologies.
+
+</div>
+
+<br>
+
+---
+
+<!-- ================= TECHNICAL SKILLS ================= -->
+
+<h2 align="center">💻 TECHNICAL SKILLS</h2>
+
+<h3 align="center">⚡ Programming & Web Development</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,html,css,js&theme=dark"/>
+</p>
+
+<h3 align="center">🗄️ Database & Development Tools</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,eclipse&theme=dark"/>
+</p>
+
+<h3 align="center">🎨 Design & Professional Skills</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/UI%20Design-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/UX%20Design-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Responsive%20Layouts-0891B2?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Design%20Systems-0D9488?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Interaction%20Design-DB2777?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Problem%20Solving-7C3AED?style=for-the-badge"/>
+</p>
+
+<br>
+
+---
+ion=fad<!-- EDUCATION & SKILLS -->
 <h2 align="center">🎓 Education & Technical Expertise</h2>
 <br>
 
