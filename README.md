@@ -72,4 +72,3 @@
 \<p align="center">
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=arunamangam23-hub&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=arunamangam23-hub\&label=Profile%20views\&color=0e75b6\&style=flat)" />
 \</p>
-&#x20;this is github profile code make it more style and use advance effects now my profile like professional github profile you know my skills hobbies intersts i will give you my resume using that add all of these
