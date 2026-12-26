@@ -149,39 +149,11 @@ A Java application for managing library records and performing CRUD operations u
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=html&size=65" />
-<br><b>HTML</b>
-<br>27%
-</td>
+<img src="https://skillicons.dev/icons?i=html,css,js,java,mysql&perline=5&theme=dark" />
 
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=css&size=65" />
-<br><b>CSS</b>
-<br>13%
-</td>
+<br><br>
 
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=js&size=65" />
-<br><b>JavaScript</b>
-<br>5%
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=java&size=65" />
-<br><b>Java</b>
-<br>33%
-</td>
-
-<td align="center" width="120">
-<img src="https://skillicons.dev/icons?i=mysql&size=65" />
-<br><b>SQL</b>
-<br>22%
-</td>
-</tr>
-</table>
+**HTML • CSS • JavaScript • Java • SQL**
 
 </div>
 <!-- =============== SOCIAL PROFILES =============== -->
