@@ -41,14 +41,6 @@ I'm interested in software development, especially Java Full Stack Development. 
 - Create personal and academic projects.
 - Explore new technologies and improve my programming skills.
 
-### 🎯 My Goals
-
-- Become a skilled Java Full Stack Developer.
-- Strengthen my programming and problem-solving skills.
-- Build real-world applications.
-- Contribute to meaningful development projects.
-- Start my professional career as a Software Developer.
-
 ### ▶️ My YouTube Channel
 
 <a href="https://www.youtube.com/@arunaxnaidu">
@@ -83,48 +75,6 @@ A Java application for managing library records and performing CRUD operations u
 **Technologies:** Java, OOP, ArrayList.
 
 <a href="https://github.com/arunamangam23-hub/Library-Management-System-Java">GitHub Repository ↗</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🎓 Student Management Portal
-
-An internship project focused on student registration, profiles, attendance and academic records.
-
-**Technologies:** Java, MySQL, JDBC.
-
-</td>
-<td width="50%">
-
-### 💍 Matrimony Management
-
-A project focused on managing matrimonial profiles and related information.
-
-**Technologies:** Java, MySQL.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 💰 Loan Management
-
-A Java project involving loan eligibility checks using age and CIBIL score criteria.
-
-**Technologies:** Java, OOP.
-
-</td>
-<td width="50%">
-
-### 🍥 Naruto Anime Wallpaper Hub
-
-A responsive anime-themed website for showcasing Naruto wallpapers.
-
-**Technologies:** HTML, CSS, Bootstrap.
 
 </td>
 </tr>
@@ -236,21 +186,6 @@ A responsive anime-themed website for showcasing Naruto wallpapers.
 <img src="https://img.shields.io/badge/84-Badges-4285F4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/103-Points-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Top-100-00A86B?style=for-the-badge"/>
-
-</div>
-
-- ☁️ **Google Cloud Arcade:** 84 badges, 103 points, Top 100 – Cohort 2 Season 2.
-- 🏅 **Salesforce Trailblazer:** 54 badges, 6 trails and 20,625+ points.
-- ⭐ **Agentblazer:** Champion and Mountaineer recognition.
-- 💻 **GeeksforGeeks Campus Mantri:** Top 500 India during first tenure.
-- 🎯 **Unstop Campus Ambassador:** Batch 1.
-- 🎪 **Blithchron – IIT Gandhinagar:** Campus Ambassador, Rank 14.
-- 🎓 **KIET:** MCA Class Representative.
-- 🤖 **Robo Race:** Participant and Volunteer.
-- 🌱 **MyCaptain:** Campus Ambassador.
-- 🏆 **Elite Coders:** Shortlisted.
-
----
 
 <!-- =============== INTERNSHIP =============== -->
 
