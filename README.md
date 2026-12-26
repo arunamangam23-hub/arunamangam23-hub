@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" />
+<img src="./assets/coding-desk-animation.gif" width="650" alt="Aruna's Animated Coding Workspace" />
 
 </div>
 
