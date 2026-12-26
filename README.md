@@ -149,17 +149,8 @@ A Java application for managing library records and performing CRUD operations u
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunamangam23-hub&layout=donut&theme=tokyonight&hide_border=true&langs_count=5"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arunamangam23-hub&theme=tokyonight"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Java-33%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML-27%25-E44D26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-22%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS-13%25-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-5%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img width="65%"
+src="https://quickchart.io/chart?width=500&height=300&backgroundColor=transparent&c={type:'doughnut',data:{labels:['Java%2033%25','HTML%2027%25','SQL%2022%25','CSS%2013%25','JavaScript%205%25'],datasets:[{data:[33,27,22,13,5],backgroundColor:['%23A855F7','%23E44D26','%234479A1','%231572B6','%23F7DF1E'],borderWidth:3,borderColor:'%230F172A'}]},options:{plugins:{legend:{display:true,position:'right',labels:{color:'white',font:{size:14},padding:18}},datalabels:{display:true,color:'white',font:{weight:'bold',size:14},formatter:(v)=>v+'%'}},cutout:'55%'}}"/>
 
 </div>
 
