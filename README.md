@@ -1,62 +1,80 @@
+<br/>
+
+---
+
+<h2 align="center">✦ Top Repositories</h2>
+
 <p align="center">
-  <a href="https://arunamangam23-hub.github.io/aruna-mangam-portfolio/">
-    <img width="80%" alt="Hello, I'm Aruna Mangam. I build software and web applications!" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,25&height=180&section=header&text=ARUNA%20MANGAM&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Java%20Full%20Stack%20Developer%20%7C%20MCA%20Student&descSize=16&descAlignY=75"/>
+  <a href="https://github.com/arunamangam23-hub/aruna-mangam-portfolio">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=arunamangam23-hub&repo=aruna-mangam-portfolio&theme=buefy&hide_border=true" />
+  </a>
+  <a href="https://github.com/arunamangam23-hub/Library-Management-System-Java">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=arunamangam23-hub&repo=Library-Management-System-Java&theme=buefy&hide_border=true" />
   </a>
 </p>
 
 <br/>
 
-I'm an MCA student and aspiring Java Full Stack Developer from India 🇮🇳
+<h2 align="center">✦ Achievements & Recognition</h2>
 
-**About me**
+**☁️ Google Cloud Arcade – Cohort 2, Season 2**
+- Completed 84 skill badges and earned 103 points.
+- Achieved Ultimate Milestone.
+- Ranked among the Top 100 participants.
 
-- 🎓 Pursuing Master of Computer Applications (MCA) at KIET.
-- 💻 Java Full Stack Developer Intern at VCUBE Software Solutions.
-- 🚀 Developed projects including Student Management Portal and Personal Portfolio.
-- 🌱 Currently improving my Java, web development and problem-solving skills.
-- ❤️ Interested in building useful applications and exploring new technologies.
-- 💬 Connect with me on [LinkedIn](https://www.linkedin.com/in/arunamangam/).
+**🏆 Salesforce Trailblazer**
+- Earned 54 badges across 6 trails.
+- Achieved 20,625+ points.
+- Recognized as Agentblazer Champion and Mountaineer.
 
-**Technologies and tools I work with**
+**💻 GeeksforGeeks Campus Mantri**
+- Selected as Campus Mantri at KIET.
+- Ranked among the Top 500 participants in India during the first tenure.
+- Received Letter of Recommendation and goodies.
 
-<p>
-  <code><img height="25" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"></code>
-  <code><img height="25" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"></code>
-  <code><img height="25" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"></code>
-  <code><img height="25" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"></code>
-  <code><img height="25" alt="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"></code>
-  <code><img height="25" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"></code>
-  <code><img height="25" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"></code>
-  <code><img height="25" alt="GitHub" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"></code>
-  <code><img height="25" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"></code>
-  <code><img height="25" alt="Eclipse" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg"></code>
-</p>
+**🚀 Campus & Community Leadership**
+- Unstop Campus Ambassador – Batch 1.
+- Blithchron IIT Gandhinagar Campus Ambassador – Rank 14.
+- MCA Class Representative at KIET.
+- Robo Race Competitor and Volunteer.
 
 <br/>
 
-| <a href="https://github.com/arunamangam23-hub"><img align="center" src="https://github-readme-stats.vercel.app/api?username=arunamangam23-hub&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Aruna's GitHub Stats" /></a> | <a href="https://github.com/arunamangam23-hub"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunamangam23-hub&layout=compact&theme=buefy&hide_border=true" /></a> |
-| ------------- | ------------- |
+<h2 align="center">✦ Professional Profiles</h2>
 
-### Top Repositories
-
-<a href="https://github.com/arunamangam23-hub">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=arunamangam23-hub&repo=aruna-mangam-portfolio&theme=buefy&hide_border=true" />
-</a>
-<a href="https://github.com/arunamangam23-hub">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=arunamangam23-hub&repo=CampusPulse&theme=buefy&hide_border=true" />
-</a>
-
-<br/>
-<br/>
-
-<p align="right">
+<p align="center">
   <a href="https://www.linkedin.com/in/arunamangam/">
-    <img align="right" alt="Aruna | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:arunamangam23@gmail.com">
-    <img align="right" alt="Aruna | Email" width="22px" src="https://cdn-icons-png.flaticon.com/512/732/732200.png"/>
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/arunamangam23-hub">
-    <img align="right" alt="Aruna | GitHub" width="22px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"/>
+  <a href="https://arunamangam23-hub.github.io/aruna-mangam-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-C46A91?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
+</p>
+
+<p align="center">
+  <a href="https://www.skills.google/public_profiles/53f3c521-d0ac-4c15-8728-f0d1ff4bd365">
+    <img src="https://img.shields.io/badge/Google%20Cloud-Skills%20Boost-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+  </a>
+  <a href="https://www.credly.com/users/aruna-mangam">
+    <img src="https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.geeksforgeeks.org/profile/arunamangam">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-Coding%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+  </a>
+  <a href="https://unstop.com/">
+    <img src="https://img.shields.io/badge/Unstop-Campus%20Ambassador-5B4BDB?style=for-the-badge"/>
+  </a>
+</p>
+
+<br/>
+
+
+<p align="center">
+  <b>Learning Continuously | Building Projects | Growing Together</b>
 </p>
