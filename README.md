@@ -142,15 +142,15 @@ A Java application for managing library records and performing CRUD operations u
 
 </div>
 
----
 <!-- =============== MOST USED LANGUAGES =============== -->
 
 <h2 align="center">📊 Most Used Languages</h2>
 
 <div align="center">
 
-<img width="65%"
-src="https://quickchart.io/chart?width=500&height=300&backgroundColor=transparent&c={type:'doughnut',data:{labels:['Java%2033%25','HTML%2027%25','SQL%2022%25','CSS%2013%25','JavaScript%205%25'],datasets:[{data:[33,27,22,13,5],backgroundColor:['%23A855F7','%23E44D26','%234479A1','%231572B6','%23F7DF1E'],borderWidth:3,borderColor:'%230F172A'}]},options:{plugins:{legend:{display:true,position:'right',labels:{color:'white',font:{size:14},padding:18}},datalabels:{display:true,color:'white',font:{weight:'bold',size:14},formatter:(v)=>v+'%'}},cutout:'55%'}}"/>
+<img width="48%" src="https://quickchart.io/chart?width=500&height=350&backgroundColor=transparent&c={type:'doughnut',data:{labels:['Java%2033%25','HTML%2027%25','SQL%2022%25','CSS%2013%25','JavaScript%205%25'],datasets:[{data:[33,27,22,13,5],backgroundColor:['%23A855F7','%23E44D26','%234479A1','%231572B6','%23F7DF1E'],borderWidth:2}]},options:{cutout:'55%',plugins:{legend:{position:'bottom',labels:{color:'white',padding:15}}}}}"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arunamangam23-hub&theme=tokyonight"/>
 
 </div>
 
