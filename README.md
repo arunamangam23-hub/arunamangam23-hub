@@ -24,7 +24,7 @@
 
 Java Full Stack Developer | MCA Student
 
-📍 Andhra Pradesh, India
+📍 Kakinada, India
 
 </div>
 
@@ -150,14 +150,17 @@ A Java application for managing library records and performing CRUD operations u
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunamangam23-hub&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arunamangam23-hub&theme=tokyonight"/>
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunamangam23-hub&layout=compact&theme=tokyonight&hide_border=true&langs_count=5"/>
 
 </div>
-
----
-
 <!-- =============== SOCIAL PROFILES =============== -->
 
 <h2 align="center">🌐 Let's Connect</h2>
@@ -203,27 +206,8 @@ A Java application for managing library records and performing CRUD operations u
 <div align="center">
 
 <img src="https://img.shields.io/badge/Google%20Cloud-Arcade%20Cohort%202-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/84-Badges-4285F4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/103-Points-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Top-100-00A86B?style=for-the-badge"/>
-
 </div>
 
-- ☁️ **Google Cloud Arcade:** 84 badges, 103 points, Top 100 – Cohort 2 Season 2.
-- 🏅 **Salesforce Trailblazer:** 54 badges, 6 trails, 20,625+ points.
-- ⭐ **Agentblazer:** Champion and Mountaineer.
-- 💻 **GeeksforGeeks Campus Mantri:** Top 500 India – First Tenure.
-- 🎯 **Unstop Campus Ambassador:** Batch 1.
-- 🎪 **Blithchron – IIT Gandhinagar:** Campus Ambassador, Rank 14.
-- 🎓 **KIET:** MCA Class Representative.
-- 🤖 **Robo Race:** Participant and Volunteer.
-- 🌱 **MyCaptain:** Campus Ambassador.
-- 🏆 **Elite Coders:** Shortlisted.
-
----
 
 <!-- =============== FOOTER =============== -->
 
