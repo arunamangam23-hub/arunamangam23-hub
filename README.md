@@ -18,28 +18,31 @@
 
 <!-- =============== ABOUT ME =============== -->
 
-## 👩‍💻 About Me
+<h2 align="center">👋 Hi, I'm Aruna Mangam!</h2>
 
-Hi! I'm **Aruna Mangam**, from Andhra Pradesh, India.
+<div align="center">
 
-I'm currently pursuing my **Master of Computer Applications (MCA)** at **Kakinada Institute of Engineering and Technology (KIET)**.
+**MCA Student | Aspiring Java Full Stack Developer**
 
-I completed my **B.Sc. in Computer Science** at Aditya Degree College.
+📍 Andhra Pradesh, India
 
-I'm interested in software development, especially Java Full Stack Development. I enjoy creating websites, learning programming concepts, and turning ideas into practical projects.
+</div>
+
+I'm pursuing **MCA at Kakinada Institute of Engineering and Technology (KIET)**. I completed my **B.Sc. in Computer Science at Aditya Degree College**.
+
+I'm passionate about software development and enjoy building websites, Java applications, and learning new technologies.
 
 ### 🎓 Education
 
-- **MCA (2025–2027)** — Kakinada Institute of Engineering and Technology, Kakinada.
+- **MCA (2025–2027)** — KIET, Kakinada.
 - **B.Sc. Computer Science (2021–2024)** — Aditya Degree College.
 
 ### 💻 What I Do
 
-- Develop websites using HTML, CSS and JavaScript.
-- Build Java applications using OOP concepts and JDBC.
-- Work with MySQL databases and CRUD operations.
-- Create personal and academic projects.
-- Explore new technologies and improve my programming skills.
+- 🌐 Develop responsive websites using HTML, CSS, JavaScript and Bootstrap.
+- ☕ Build Java applications using OOP, JDBC and MySQL.
+- 🚀 Create projects and practise real-world development.
+- 🌱 Continuously learn and improve my programming skills.
 
 ### ▶️ My YouTube Channel
 
@@ -187,20 +190,6 @@ A Java application for managing library records and performing CRUD operations u
 <img src="https://img.shields.io/badge/103-Points-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Top-100-00A86B?style=for-the-badge"/>
 
-<!-- =============== INTERNSHIP =============== -->
-
-## 💼 Internship Experience
-
-### Java Full Stack Intern
-**VCUBE Software Solutions Pvt. Ltd. | April – October 2026**
-
-- Worked on a Student Management Portal.
-- Practised Java programming and MySQL database operations.
-- Worked on student registration and record management.
-- Applied OOP concepts and CRUD operations.
-- Used GitHub for project version control.
-
----
 
 <!-- =============== FOOTER =============== -->
 
