@@ -149,13 +149,13 @@ A Java application for managing library records and performing CRUD operations u
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,java,mysql&perline=5&theme=dark" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunamangam23-hub&layout=donut&theme=tokyonight&hide_border=true&langs_count=5"/>
 
-<br><br>
-
-**HTML • CSS • JavaScript • Java • SQL**
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arunamangam23-hub&theme=tokyonight"/>
 
 </div>
+
+---
 <!-- =============== SOCIAL PROFILES =============== -->
 
 <h2 align="center">🌐 Let's Connect</h2>
