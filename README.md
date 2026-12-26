@@ -10,16 +10,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;MCA+Student+%7C+2027;Building+Ideas+Into+Projects;Learning+and+Growing+Every+Day" />
 
-<br><br>
-
-<!-- ANIMATED CODING GIRL -->
-
-<img src="./coding-desk-animation.gif"
-     width="250" hieght="150"
-     alt="Animated Coding Girl"/>
-
-<br><br>
-
 </div>
 
 ---
