@@ -15,7 +15,7 @@
 <!-- ANIMATED CODING GIRL -->
 
 <img src="./coding-desk-animation.gif"
-     width="650"
+     width="250"
      alt="Animated Coding Girl"/>
 
 <br><br>
