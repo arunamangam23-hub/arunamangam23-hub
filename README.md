@@ -2,18 +2,27 @@
 
 <div align="center">
 
+<!-- ANIMATED NAME BANNER -->
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:6A11CB,50:9B59B6,100:2575FC&text=Aruna%20Mangam&fontSize=65&fontColor=ffffff&fontAlignY=42&font=Pacifico&desc=Java%20Full%20Stack%20Developer%20%7C%20MCA%20Student&descSize=19&descAlignY=65&animation=twinkling" />
+
+<!-- TYPING ANIMATION -->
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;MCA+Student+%7C+2027;Building+Ideas+Into+Projects;Learning+and+Growing+Every+Day" />
 
 <br><br>
 
-<img src="./assets/coding-desk-animation.gif" width="650" alt="Aruna's Animated Coding Workspace" />
+<!-- ANIMATED CODING GIRL -->
+
+<img src="./coding-desk-animation.gif"
+     width="650"
+     alt="Animated Coding Girl"/>
+
+<br><br>
 
 </div>
 
 ---
-
 <!-- =============== ABOUT ME =============== -->
 
 
