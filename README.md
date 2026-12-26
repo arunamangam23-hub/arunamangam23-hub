@@ -139,18 +139,6 @@ A Java application for managing library records and performing CRUD operations u
 
 </div>
 
-<!-- =============== MOST USED LANGUAGES =============== -->
-
-<h2 align="center">📊 Most Used Languages</h2>
-
-<div align="center">
-
-<img width="65%" src="https://quickchart.io/chart?width=600&height=400&backgroundColor=transparent&c={type:'doughnut',data:{labels:['Java%2033%25','HTML%2027%25','SQL%2022%25','CSS%2013%25','JavaScript%205%25'],datasets:[{data:[33,27,22,13,5],backgroundColor:['%23A855F7','%23E44D26','%234479A1','%231572B6','%23F7DF1E'],borderColor:'%230F172A',borderWidth:3}]},options:{cutout:'55%',plugins:{legend:{display:true,position:'bottom',labels:{color:'white',font:{size:14},padding:18}},datalabels:{display:true,color:'white',font:{weight:'bold',size:16},formatter:(v)=>v+'%'}}}}"/>
-
-</div>
-
----
-
 ---
 <!-- =============== SOCIAL PROFILES =============== -->
 
